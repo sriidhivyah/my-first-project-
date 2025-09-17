@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gradsheet Clone</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+    body {
+      background: #f5f9ff;
+      color: #333;
+    }
+    header {
+      background: #2c3e50;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 26px;
+    }
+    nav a {
+      color: white;
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    main {
+      padding: 30px;
+    }
+    h2 {
+      margin-bottom: 15px;
+      color: #2c3e50;
+    }
+    /* Dashboard Cards */
+    .cards {
+      display: flex;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      flex: 1;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 10px;
+      color: #16a085;
+    }
+    .card p {
+      font-size: 18px;
+      font-weight: bold;
+    }
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 30px;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    th, td {
+      padding: 12px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+    th {
+      background: #16a085;
+      color: white;
+    }
+    /* Assessments */
+    ul {
+      list-style: none;
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+    ul li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+    ul li:last-child {
+      border-bottom: none;
+    }
+    /* Profile Form */
+    form {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      width: 50%;
+    }
+    form label {
+      display: block;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 15px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    input[type="submit"] {
+      background: #16a085;
+      color: white;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+    }
+    input[type="submit"]:hover {
+      background: #138d75;
+    }
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Gradsheet</h1>
+    <nav>
+      <a href="#">Dashboard</a>
+      <a href="#">Courses</a>
+      <a href="#">Assessments</a>
+      <a href="#">Blogs</a>
+      <a href="#">Code</a>
+      <a href="#">LSRW</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Dashboard</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Courses</h3>
+        <p>3 Active</p>
+      </div>
+      <div class="card">
+        <h3>Assessments</h3>
+        <p>2 Pending</p>
+      </div>
+      <div class="card">
+        <h3>Blogs</h3>
+        <p>5 Published</p>
+      </div>
+    </div>
+
+    <h2>Courses</h2>
+    <table>
+      <tr>
+        <th>Course</th>
+        <th>Status</th>
+        <th>Grade</th>
+      </tr>
+      <tr>
+        <td>Web Development</td>
+        <td>Completed</td>
+        <td>A</td>
+      </tr>
+      <tr>
+        <td>Data Science</td>
+        <td>In Progress</td>
+        <td>B+</td>
+      </tr>
+      <tr>
+        <td>Networking</td>
+        <td>Not Started</td>
+        <td>-</td>
+      </tr>
+    </table>
+
+    <h2>Assessments</h2>
+    <ul>
+      <li>Quiz 1 - ✅ Completed</li>
+      <li>Assignment 2 - ⏳ Pending</li>
+      <li>Project Demo - 📅 Scheduled</li>
+    </ul>
+
+    <h2>Profile</h2>
+    <form>
+      <label>Name: <input type="text" name="name"></label>
+      <label>Email: <input type="email" name="email"></label>
+      <label>Course:
+        <select>
+          <option>Web Development</option>
+          <option>Data Science</option>
+          <option>Networking</option>
+        </select>
+      </label>
+      <input type="submit" value="Update Profile">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Gradsheet Clone Project</p>
+  </footer>
+</body>
+</html>
